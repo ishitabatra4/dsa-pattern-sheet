@@ -18,6 +18,8 @@ For a GeeksforGeeks question, start the slug with `gfg-` and use `0` as the numb
 
 A topic's `s` list names its sub-patterns in order: `["Name", "One-line hint", how many questions]`. The counts must add up to the topic's questions.
 
+The page shows three sheets from the same rows: Main, Top 150 (the slugs in `TOP`) and Service Based (the slugs in `SVC`). Flag `X` marks a question that is only in Service Based. If you remove a question from `DATA`, remove it from `TOP`, `SVC` and `CO` too.
+
 `CN` lists the companies and `CO` says which ones each question has. The comment above `CO` says where they come from.
 
 Push to `main` and the site updates. To run it locally, open `index.html`.
